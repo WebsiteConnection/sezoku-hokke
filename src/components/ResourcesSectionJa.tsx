@@ -18,7 +18,7 @@ const resources = [
     title: "音声朗読",
     description: "論文『内在からの究極』の朗読をお聞きいただけます。",
     icon: Headphones,
-    url: "https://drive.google.com/file/d/18ydRe3MUxqqMImycKjj8soFj6Am4SOTW/view?usp=sharing"
+    url: "https://www.paper2audio.com/paper/-Full-Text-cc501ac7-0c4c-4940-8a37-fdd9b6ac82b8"
   },
   {
     title: "世俗の祈り",

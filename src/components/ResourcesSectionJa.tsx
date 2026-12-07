@@ -12,7 +12,7 @@ const resources = [
     title: "『内在からの究極』",
     description: "2024年に初めて発表された学術論文の最新版をご覧いただけます。",
     icon: BookOpen,
-    url: "https://drive.google.com/file/d/1DV25M01MNvVrEjAj4A9v5yoU0ESxgd1T/view?usp=drive_link"
+    url: "/main-article-ja.pdf"
   },
   {
     title: "音声朗読",

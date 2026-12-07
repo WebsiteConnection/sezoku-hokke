@@ -6,7 +6,7 @@ const resources = [
     title: "紹介動画",
     description: "本教えの概要を簡潔に説明した12分間のスライドプレゼンテーションをご覧ください。",
     icon: Play,
-    url: "/intro-video.mp4" //
+    url: "/intro-ja.mp4" //
   },
   {
     title: "『内在からの究極』",

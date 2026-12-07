@@ -52,7 +52,10 @@ const ResourcesSectionJa = () => {
       <div className="max-w-4xl mx-auto">
         <h2 className="text-2xl md:text-3xl font-light text-neutral-900 text-center mb-4" style={{ fontFamily: "'Noto Sans JP', sans-serif" }}>
           この教えを知る
-        </h2>       
+        </h2>    
+        <p className="text-neutral-900 text-center max-w-2xl mx-auto mb-12 leading-relaxed">
+          本サイトで扱う内容はやや複雑で多岐にわたるため、この教えをより深く理解していただくための資料を以下にまとめました。
+        </p>
         <div className="grid gap-6 md:grid-cols-2">
           {resources.map((resource, index) => {
             // Check if this card is the odd one out at the very end of the list

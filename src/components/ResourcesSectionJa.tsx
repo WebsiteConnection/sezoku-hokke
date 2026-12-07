@@ -24,7 +24,7 @@ const resources = [
     title: "世俗の祈り",
     description: <><em>『法華経』</em>に基づく伝統的な儀礼を、いかにして世俗的な世界観に適応させることができるかを考察します。</>,
     icon: Heart,
-    url: "https://drive.google.com/file/d/1gDc1oaHPlhOIbnTrhTV3ntTM0kd6YtpQ/view?usp=drive_link"
+    url: "/prayers-ja.pdf"
   },
   {
     title: "世俗仏教ネットワークの記事",
@@ -36,7 +36,7 @@ const resources = [
     title: "グロマイヤー賞ノミネート",
     description: "2027年グロマイヤー賞（宗教部門）の推薦資料です。",
     icon: Award,
-    url: "https://drive.google.com/file/d/1K2P8tYJ8jySWwSdpJvvBAh6va9DcwoLw/view?usp=drive_link"
+    url: "/nomination-ja.pdf"
   },
   {
     title: "世俗仏教運動",

@@ -40,7 +40,7 @@ const resources = [
   },
   {
     title: "世俗仏教ハブ",
-    description: "世俗仏教運動の諸潮流へのリンク",
+    description: "世俗仏教運動のあらゆる流派へのリンク",
     icon: Globe,
     url: "https://sezoku-bukkyo.vercel.app/"
   }

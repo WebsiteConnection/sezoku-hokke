@@ -34,7 +34,7 @@ const resources = [
   },
   {
     title: "グロマイヤー賞ノミネート",
-    description: "2027年グロマイヤー賞（宗教部門）の推薦資料です。",
+    description: "宗教部門への推薦",
     icon: Award,
     url: "/nomination-ja.pdf"
   },

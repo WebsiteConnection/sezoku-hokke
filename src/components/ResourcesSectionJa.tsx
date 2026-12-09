@@ -33,8 +33,8 @@ const resources = [
     url: "/sbn-article-ja.pdf"
   },
   {
-    title: "グロマイヤー賞ノミネート",
-    description: "宗教部門への推薦",
+    title: "賞へのノミネート",
+    description: "グロマイヤー賞（宗教部門）への推薦",
     icon: Award,
     url: "/nomination-ja.pdf"
   },
